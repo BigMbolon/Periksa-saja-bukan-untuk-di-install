@@ -1,0 +1,14 @@
+# Wajib
+requests
+numpy
+pillow
+# Caption otomatis (lokal, gratis)
+faster-whisper
+# Hapus background (lokal, gratis)
+rembg
+onnxruntime
+# Hapus objek (inpaint)
+opencv-python-headless
+# Hapus suara / pisah vokal-musik (lokal, gratis; berat, butuh torch)
+demucs
+# Juga wajib di luar pip: FFmpeg 5+ (ffmpeg & ffprobe di PATH)
